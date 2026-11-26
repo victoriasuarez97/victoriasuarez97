@@ -30,4 +30,4 @@
   <img src="assets/readme/links.png" width="114" alt="find me">
 </picture>
 
-[LinkedIn](https://www.linkedin.com/in/victoria-suarez1997/)
+[Portfolio 🐈](https://portfolio-xi-mocha-70.vercel.app/) | [LinkedIn 🫂](https://www.linkedin.com/in/victoria-suarez1997/)
